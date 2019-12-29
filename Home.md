@@ -1,5 +1,10 @@
-Welcome to the trinitybullet wiki!
+# プロジェクトEscape「Trinity Bullet」
 
-ハッピーハロウィン！！！
+## 概要
 
-![ハロウィン](./img/day2_ranking.png)
+## プレイ動画
+
+[プロジェクトEscape「Trinity Bullet」プレイ動画（Player: うっちー）](https://www.youtube.com/watch?v=6hRpQWl2voI&feature=youtu.be)
+
+## このサイトについて
+
