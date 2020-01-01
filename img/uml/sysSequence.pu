@@ -1,0 +1,54 @@
+@startuml
+
+actor staff
+actor player
+
+participant GameplayManager as gm
+participant Master as esp
+participant Panel as pn
+participant WebServer as web
+
+autonumber
+
+esp ->> gm: connect
+esp ->> gm: 待機状態Msg
+
+loop
+    Note over esp,pn: デモ点灯
+end
+Note over gm: ゲーム開始待機
+
+player ->> staff: エントリー
+staff ->> gm: プレイヤー登録
+
+gm ->> esp: Player情報 
+esp ->> gm: 登録操作のロック
+Note over esp: スタートSW待機
+esp ->> pn: StartSW待ち通知
+player ->> pn: ID:13(中心のパネル) 押下
+pn ->> esp: StartSW押下通知
+
+staff ->> player: ゲーム開始の案内
+
+esp ->> gm: ゲームスタート通知
+Note over gm,pn: ゲームスタート
+Note over esp: タイマ開始
+
+loop
+    esp ->> pn: パネル点灯命令（色情報）
+    player ->> pn: 点灯したパネルを踏む
+    pn ->> esp: パネル押下通知
+    Note right of esp: SE鳴らす
+    Note right of esp: 体力減算 or 増加
+end
+
+Note over esp: タイマ終了
+Note over gm,pn: ゲーム終了
+esp ->> web: プレイ結果送信
+esp ->> gm: 待機状態Msg
+loop
+    Note over esp,pn: デモ点灯
+end
+
+Note over gm,web: 繰り返し
+@enduml
