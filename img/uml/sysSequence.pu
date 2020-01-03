@@ -24,11 +24,13 @@ staff ->> gm: プレイヤー登録
 gm ->> esp: Player情報 
 esp ->> gm: 登録操作のロック
 Note over esp: スタートSW待機
+
 esp ->> pn: StartSW待ち通知
+
+Note over pn: ID:13（中心のパネル）点滅
+staff ->> player: ゲーム開始の案内
 player ->> pn: ID:13(中心のパネル) 押下
 pn ->> esp: StartSW押下通知
-
-staff ->> player: ゲーム開始の案内
 
 esp ->> gm: ゲームスタート通知
 Note over gm,pn: ゲームスタート
