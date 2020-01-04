@@ -1,0 +1,38 @@
+@startuml
+
+title Panel States
+
+[*] --> SETUP
+
+SETUP : initialize Serial,Gpio,CAN Driver
+SETUP : Get own CAN ID
+SETUP : Set MsTimer
+SETUP --> WAIT_MSG : Finish Initialize
+
+WAIT_MSG : Buffer,Flag Clear
+WAIT_MSG : Wait CAN Message
+WAIT_MSG : (Push)Light On Panel LED
+WAIT_MSG --> PROC_MSG : Receive Message
+
+PROC_MSG : Store message in Buffer
+PROC_MSG : Set Panel LED & LED Timer
+PROC_MSG --> WAIT_SW_TIMER : Msg: BtnFlag == TRUE
+PROC_MSG --> WAIT_TIMER :  Msg: BtnFlag == FALSE
+PROC_MSG --> WAIT_StartSW :  Msg: StartBtnFlag == TRUE
+
+WAIT_TIMER : Fade out the LED 
+WAIT_TIMER --> WAIT_MSG : Finish Timer
+
+WAIT_SW_TIMER : Fade out the LED 
+WAIT_SW_TIMER : Wait Push Switch
+WAIT_SW_TIMER --> SEND_MSG : Push Switch
+WAIT_SW_TIMER --> WAIT_MSG : Timeout
+
+WAIT_StartSW : Blink Panel LED
+WAIT_StartSW : Wait Push Switch
+WAIT_StartSW --> SEND_MSG : Push Switch
+
+SEND_MSG : Send CAN Msg
+SEND_MSG --> WAIT_MSG : Sent CAN Msg
+
+@enduml
