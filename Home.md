@@ -10,13 +10,16 @@
 - [TrinityBullet ゲーム説明用紙](https://github.com/drmus0715/trinitybullet/blob/master/doc/TirinityBullet_%E8%AA%AC%E6%98%8E%E7%94%A8%E7%B4%99_v2.pdf)
 - [TrinityBullet ゲーム説明動画](https://youtu.be/X1l-RoV6K1E)
 - [TrinityBullet ストーリー説明動画](https://youtu.be/qQiIHOuz2Jk)
+- [TrinityBullet CM](https://youtu.be/Hnw7tPekPGE)
 
 ![外観](./img/trinityBullet.JPG)
 
 
 ## プレイ動画
 
-[プロジェクトEscape「Trinity Bullet」プレイ動画（Player: うっちー）](https://www.youtube.com/watch?v=6hRpQWl2voI&feature=youtu.be)
+[プロジェクトEscape「Trinity Bullet」プレイ動画（Player: じんじゃー）](https://youtu.be/YOHn6vu4is8)
+[プロジェクトEscape「Trinity Bullet」プレイ動画（Player: みのり）](https://youtu.be/JjjHpNvVQ8s)
+[プロジェクトEscape「Trinity Bullet」プレイ動画（Player: うっちー）](https://youtu.be/6hRpQWl2voI)
 
 ## このサイトについて
 
