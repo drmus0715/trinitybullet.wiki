@@ -18,7 +18,9 @@
 ## プレイ動画
 
 [プロジェクトEscape「Trinity Bullet」プレイ動画（Player: じんじゃー）](https://youtu.be/YOHn6vu4is8)
+
 [プロジェクトEscape「Trinity Bullet」プレイ動画（Player: みのり）](https://youtu.be/JjjHpNvVQ8s)
+
 [プロジェクトEscape「Trinity Bullet」プレイ動画（Player: うっちー）](https://youtu.be/6hRpQWl2voI)
 
 ## このサイトについて
