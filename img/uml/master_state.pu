@@ -1,0 +1,15 @@
+@startuml
+
+title Master(ESP32) States
+
+[*] --> WAIT_ENET
+
+WAIT_ENET --> WAIT_PLAYERINFO : Connect Network
+
+WAIT_PLAYERINFO --> WAIT_START_SW : Receive PlayerInfo (from GameMng)
+
+WAIT_START_SW --> WORKING_TIMER : Receive CAN StartSW Msg (from Panel)
+
+WORKING_TIMER --> WAIT_PLAYERINFO : Finish Timer
+
+@enduml
