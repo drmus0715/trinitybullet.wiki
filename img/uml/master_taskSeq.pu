@@ -1,0 +1,15 @@
+@startuml
+
+autonumber
+
+participant xCanRxTask as cantx
+participant xCanTxTask as cantx
+participant tcp_server_task as tcp
+participant xHpdltbTask as hpdl
+participant xDfplayerTask as dfp
+participant http_client_task as http
+participant xCtrlTxTask as ctrltx
+participant xCtrlRxTask as ctrlrx
+
+
+@enduml
