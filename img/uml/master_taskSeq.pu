@@ -11,5 +11,7 @@ participant http_client_task as http
 participant xCtrlTxTask as ctrltx
 participant xCtrlRxTask as ctrlrx
 
+'書くのがしんどいのでやめます'
+
 
 @enduml
